@@ -17,7 +17,7 @@ Ett roligt och enkelt **bordtennis/Pong**-spel i en enda HTML-fil med Canvas. Pe
 
 **Spelare 2 (Höger - Röd)**
 - `O` — Paddel upp
-- `L` — Paddel ner
+- `K` — Paddel ner
 - `M` — **Power Hit** ⚡
 
 **Övrigt**

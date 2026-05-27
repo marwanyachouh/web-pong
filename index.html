@@ -96,7 +96,7 @@
                 </div>
                 <div class="space-y-3 font-mono text-emerald-200">
                     <div class="flex justify-between"><span>O</span><span class="text-red-400">↑ PADDLE</span></div>
-                    <div class="flex justify-between"><span>L</span><span class="text-red-400">↓ PADDLE</span></div>
+                    <div class="flex justify-between"><span>K</span><span class="text-red-400">↓ PADDLE</span></div>
                     <div class="flex justify-between"><span>M</span><span class="text-amber-400">POWER HIT ⚡</span></div>
                 </div>
             </div>
@@ -242,7 +242,7 @@
                     'PAUSAD',
                     '🏓',
                     `Tryck <span class="text-emerald-400">ESC</span> igen för att fortsätta<br>
-                   <span class="text-xs mt-6 block">Q/A/Z — Vänster • O/L/M — Höger</span>`,
+                   <span class="text-xs mt-6 block">Q/A/Z — Vänster • O/K/M — Höger</span>`,
                     false
                 );
                 playBeep(400, 60);
@@ -286,7 +286,7 @@
             if (keys['o'] || keys['O']) {
                 paddle2.y -= PADDLE_SPEED;
             }
-            if (keys['l'] || keys['L']) {
+            if (keys['k'] || keys['K']) {
                 paddle2.y += PADDLE_SPEED;
             }
             
@@ -536,7 +536,7 @@
                         <div class="font-bold text-blue-400">VÄNSTER</div>
                         <div></div>
                         <div>Q = upp</div><div>O = upp</div>
-                        <div>A = ner</div><div>L = ner</div>
+                        <div>A = ner</div><div>K = ner</div>
                         <div class="text-amber-400">Z = POWER ⚡</div><div class="text-amber-400">M = POWER ⚡</div>
                     </div>
                     <div class="mt-8 text-amber-300 text-xs">FÖRST TILL 7 VINNER</div>
